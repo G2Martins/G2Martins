@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-<p align="center"><sub>Data Engineer &amp; Full Stack Developer from Brasília, Brazil. Open to data engineering, BI and full stack roles, on-site or remote.</sub></p>
+<p align="center"><sub>Data Engineer &amp; Full Stack Developer from Brasília, Brazil. Open to data engineering, applied AI and BI roles in João Pessoa, Brasília or remote across Brazil.</sub></p>
 
 <p align="center">
   <a href="https://g2portfolio.grovicdata.com"><img src="https://img.shields.io/badge/Portf%C3%B3lio-g2portfolio.grovicdata.com-003ADD?style=flat-square&labelColor=001C80&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMiAxMmgyME0xMiAyYTE1LjMgMTUuMyAwIDAgMSAwIDIwTTEyIDJhMTUuMyAxNS4zIDAgMCAwIDAgMjAiLz48L3N2Zz4%3D" alt="Portfólio: g2portfolio.grovicdata.com"></a>
@@ -14,13 +14,14 @@
   <a href="https://g2portfolio.grovicdata.com/cv/gustavo-martins-gripaldi-cv.pdf"><img src="https://img.shields.io/badge/CV-PDF-003ADD?style=flat-square&labelColor=001C80&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTE1IDJINmEyIDIgMCAwIDAtMiAydjE2YTIgMiAwIDAgMCAyIDJoMTJhMiAyIDAgMCAwIDItMlY3WiIvPjxwYXRoIGQ9Ik0xNCAydjRhMiAyIDAgMCAwIDIgMmg0TTEyIDE4di02TTkgMTVsMyAzIDMtMyIvPjwvc3ZnPg%3D%3D" alt="Currículo em PDF"></a>
 </p>
 
-Sou Gustavo Martins Gripaldi, engenheiro de dados e desenvolvedor full stack em Brasília. Hoje sou **Assistente de Engenharia de Dados na Brasal Participações**, onde trabalho com Snowflake, SQL, PySpark, Microsoft Fabric e Power BI e levei cargas ETL do ERP SAP de **4 horas para 1 hora**. Antes dos dados, construí software: na PGFN entreguei em 8 meses uma plataforma de repositório digital que gerou **R$ 1 milhão de economia**. Também cofundei a [Grovic Data](https://grovicdata.com) e criei o [G2 Boost](https://github.com/G2Martins/G2-Boost/releases).
+Sou Gustavo Martins Gripaldi, engenheiro de dados e desenvolvedor full stack em Brasília. Hoje sou **Assistente de Engenharia de Dados na Brasal Participações**, onde migro a plataforma de dados do Microsoft Fabric para o **Snowflake**, com IA consultando os dados por Semantic Views e MCP. Antes, levei cargas ETL do ERP SAP de **4 horas para 1 hora**. Sou formado em Engenharia de Computação pelo IESB e curso a pós em AI Scientist na FIAP. Antes dos dados, construí software: na PGFN entreguei em 8 meses uma plataforma de repositório digital que gerou **R$ 1 milhão de economia**. Também cofundei a [Grovic Data](https://grovicdata.com) e criei o [G2 Boost](https://github.com/G2Martins/G2-Boost/releases).
 
 ## Agora
 
 | | Papel | Foco |
 |:--|:--|:--|
-| **Brasal Participações** | Assistente de Engenharia de Dados | Snowflake · SQL · PySpark · Power BI |
+| **Brasal Participações** | Assistente de Engenharia de Dados | Snowflake · Iceberg · Snowpark · MCP |
+| **FIAP** | Pós em AI Scientist | ML · Deep Learning · GenAI · MLOps |
 | **[Grovic Data](https://grovicdata.com)** | Cofundador | [Valerium](https://valerium.grovicdata.com) · [ProntuSMART](https://prontusmart.grovicdata.com) |
 | **[G2 Boost](https://github.com/G2Martins/G2-Boost/releases)** | Criador · release v0.9.3 | Windows · Rust + React |
 
@@ -105,14 +106,16 @@ Sou Gustavo Martins Gripaldi, engenheiro de dados e desenvolvedor full stack em 
 
 ## Formação & certificações
 
-**Engenharia da Computação**, IESB (2023 a 2026, em andamento) · monitor de Algoritmos e Programação de Computadores (APC I).
+**Pós-graduação em AI Scientist**, FIAP (dez/2026 a jan/2028, em andamento) · Machine Learning, Deep Learning, NLP, IA generativa e MLOps.
 
-<sub>Microsoft · [AI Skills Fest 2026](https://www.credly.com/badges/8001e6ec-67ca-427e-bb84-cf1097341025/linked_in_profile) &nbsp;|&nbsp; SAP · [Analytics Cloud: Data Connections & Performance](https://badger.learning.sap.com/verify/xytih-luvup-nipyd-negoc-fofic) &nbsp;|&nbsp; Google · [Foundations: Data, Data, Everywhere](https://www.coursera.org/account/accomplishments/verify/UW3IAVYE62WR), [Ask Questions to Make Data-Driven Decisions](https://www.coursera.org/account/accomplishments/verify/4MUK6I6H8OF6) &nbsp;|&nbsp; DIO · [Santander Bootcamp Fullstack Java + Angular](https://www.dio.me/certificate/ZLR6VNRL/share), [Python](https://www.dio.me/certificate/1HLDDOYX/share), [Angular](https://www.dio.me/certificate/W9DVXIFM/share), [PostgreSQL](https://www.dio.me/certificate/5B1FE78F/share) &nbsp;|&nbsp; [todas no LinkedIn](https://www.linkedin.com/in/g2martins/details/certifications/)</sub>
+**Engenharia de Computação**, IESB (2023 a 2026, concluída) · TCC aprovado: [Routify](https://routify.grovicdata.com) · monitor de Algoritmos e Programação de Computadores (APC I).
+
+<sub>Microsoft · [AI Skills Fest 2026](https://www.credly.com/badges/8001e6ec-67ca-427e-bb84-cf1097341025/linked_in_profile) &nbsp;|&nbsp; SAP · [Analytics Cloud: Data Connections & Performance](https://badger.learning.sap.com/verify/xytih-luvup-nipyd-negoc-fofic) &nbsp;|&nbsp; Google · [Data Analytics Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/P6OB1DH8NRQG) &nbsp;|&nbsp; DIO · [Santander Bootcamp Fullstack Java + Angular](https://www.dio.me/certificate/ZLR6VNRL/share), [Python](https://www.dio.me/certificate/1HLDDOYX/share), [Angular](https://www.dio.me/certificate/W9DVXIFM/share), [PostgreSQL](https://www.dio.me/certificate/5B1FE78F/share) &nbsp;|&nbsp; [todas no LinkedIn](https://www.linkedin.com/in/g2martins/details/certifications/)</sub>
 
 <br>
 
 <p align="center">
   <a href="https://g2portfolio.grovicdata.com"><img src="https://raw.githubusercontent.com/G2Martins/G2Martins/main/assets/g2-mark.svg" width="44" alt="Marca G2"></a><br>
-  <sub>Aberto a oportunidades em engenharia de dados, BI e full stack, presencial em Brasília ou remoto.</sub><br>
+  <sub>Aberto a vagas em engenharia de dados, IA aplicada e BI: João Pessoa (presencial, híbrido ou remoto), Brasília (híbrido ou remoto) e remoto em todo o Brasil.</sub><br>
   <sub><a href="https://g2portfolio.grovicdata.com"><b>g2portfolio.grovicdata.com</b></a></sub>
 </p>
